@@ -28,7 +28,7 @@ Change style and every citation, note number and the reference list update toget
 - **Submission-ready files:** Word (.docx) with real footnotes, equations and page numbers; PDF; archival PDF/A for thesis repositories. IEEE journal and conference papers come out in two columns.
 - **Sources Library:** connect Zotero, or import BibTeX or RIS from Mendeley, EndNote, JabRef or Google Scholar. Duplicates are skipped.
 - **Blocks for every subject:** figures, tables, numbered equations (LaTeX), block quotations, lists and appendices, plus interview excerpts, theorems and proofs, code and algorithms, and linguistic examples with gloss and translation. Contents, list of figures and list of tables in one block each.
-- **No AI.** There's no AI in the app at all. It doesn't write, rewrite, paraphrase or suggest anything, so every sentence in your paper is yours.
+- **No AI.** There's no AI in the app at all. It doesn't write, rewrite or paraphrase anything, so every sentence in your paper is yours.
 - **Private by design:** your papers and sources stay on your computer. No cloud account, no tracking. Works offline; it only needs the internet once every 30 days.
 - **Never lose work:** a recovery copy is kept seconds behind your typing.
 
