@@ -2,6 +2,12 @@
 
 What changed in each version of Academic Block Writer. The app tells you when a new version is out, and your licence carries over.
 
+## 1.3.1 (15 December 2026)
+
+- Word import reads theses more reliably: a thesis with an author note or with no degree statement, and an approval page followed by a dedication, now come in as a thesis, with the title page, abstract and front matter pages in place.
+- Word import links MLA citations that name a group in full, or a work by its title, to their sources.
+- A long chapter whose figures kept moving now breaks its pages in Word where the PDF does.
+
 ## 1.3.0 (15 December 2026)
 
 - Theses: a **Degree statement** box on the title page, printed under your name, and a new **Approval page** for your committee's names and roles.
