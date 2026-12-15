@@ -2,6 +2,17 @@
 
 What changed in each version of Academic Block Writer. The app tells you when a new version is out, and your licence carries over.
 
+## 1.3.0 (15 December 2026)
+
+- Theses: a **Degree statement** box on the title page, printed under your name, and a new **Approval page** for your committee's names and roles.
+- Word import recognises a thesis (its title page, approval page and chapters) and sets the paper up as a thesis or dissertation.
+- Word import keeps pictures that share a paragraph with their caption, keeps your own words in typed footnotes, reads an APA paper's running head from the page header, and reads more journal, book and thesis entries.
+- OSCOLA: judgment paragraphs, **paras** for a span, an organisation's abbreviation given once and then used alone, and **(forthcoming)** articles.
+- AGLC4: citing a source again in your own footnote prints **at 12** or **(n 1)**.
+- Clicking **Cite** straight after a word or full stop adds the space before the citation.
+- A list of figures, tables, cases or legislation with nothing in it is left out of the PDF and the Word file.
+- Smaller fixes to PDF export, tables, blueprints, IEEE contents and due dates.
+
 ## 1.2.9 (7 December 2026)
 
 - Vancouver covers eleven more of *Citing Medicine*'s forms, including authors' affiliations, full first names (a Page setup choice), whole journals, preprints and patents.
