@@ -2,6 +2,20 @@
 
 What changed in each version of Academic Block Writer. The app tells you when a new version is out, and your licence carries over.
 
+## 1.3.2 (20 December 2026)
+
+- Deleting a block, a table row or column, a turn, a sub-example or an image shows **Undo** for a few seconds.
+- A figure's note runs on at the end of its caption in Chicago, Harvard, AGLC4 and OSCOLA, with no "Source:" label; MLA, IEEE and Vancouver now print a figure's note there too.
+- MLA and Chicago student essays centre and number their equations.
+- Raised letters you type (pʰ, a table's note letter ᵃ) print as real superscripts in the PDF and the Word file.
+- Chicago: a video's director prints straight after the people featured. IEEE prints a run of years in full, **1997–1998**.
+- AGLC4 and OSCOLA: a case named in your sentence stays unnamed in its footnote when your own footnote text cites it again.
+- Switching between an essay and a thesis or dissertation keeps each section's text under its counterpart.
+- A mistake in an equation's LaTeX is explained in plain words.
+- Tables: rows and columns can be deleted from the keyboard and on a touch screen, and screen readers name each cell.
+- Word import keeps an IEEE figure that comes straight after the title.
+- After a few exports, a licence for life asks once whether you'd leave a short review.
+
 ## 1.3.1 (15 December 2026)
 
 - Word import reads theses more reliably: a thesis with an author note or with no degree statement, and an approval page followed by a dedication, now come in as a thesis, with the title page, abstract and front matter pages in place.
